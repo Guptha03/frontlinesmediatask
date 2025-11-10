@@ -1,0 +1,322 @@
+[
+  {
+    "id": 1,
+    "name": "Vertex Solutions",
+    "location": "Pune, India",
+    "industry": "AI/ML",
+    "employees": 921,
+    "website": "https://vertexsolutions.example.com"
+  },
+  {
+    "id": 2,
+    "name": "Crescent Systems",
+    "location": "New York, USA",
+    "industry": "AI/ML",
+    "employees": 1914,
+    "website": "https://crescentsystems.example.com"
+  },
+  {
+    "id": 3,
+    "name": "Crescent Soft",
+    "location": "Mumbai, India",
+    "industry": "Energy",
+    "employees": 1135,
+    "website": "https://crescentsoft.example.com"
+  },
+  {
+    "id": 4,
+    "name": "Summit Systems",
+    "location": "Hyderabad, India",
+    "industry": "Healthcare",
+    "employees": 1842,
+    "website": "https://summitsystems.example.com"
+  },
+  {
+    "id": 5,
+    "name": "Aurora Works",
+    "location": "London, UK",
+    "industry": "Gaming",
+    "employees": 1420,
+    "website": "https://auroraworks.example.com"
+  },
+  {
+    "id": 6,
+    "name": "Nimbus Tech",
+    "location": "Pune, India",
+    "industry": "AI/ML",
+    "employees": 142,
+    "website": "https://nimbustech.example.com"
+  },
+  {
+    "id": 7,
+    "name": "Summit Labs",
+    "location": "Chennai, India",
+    "industry": "AI/ML",
+    "employees": 659,
+    "website": "https://summitlabs.example.com"
+  },
+  {
+    "id": 8,
+    "name": "Ion Works",
+    "location": "New York, USA",
+    "industry": "Fintech",
+    "employees": 1665,
+    "website": "https://ionworks.example.com"
+  },
+  {
+    "id": 9,
+    "name": "Quantum Studios",
+    "location": "London, UK",
+    "industry": "AI/ML",
+    "employees": 606,
+    "website": "https://quantumstudios.example.com"
+  },
+  {
+    "id": 10,
+    "name": "Lumen Systems",
+    "location": "Pune, India",
+    "industry": "AgriTech",
+    "employees": 1959,
+    "website": "https://lumensystems.example.com"
+  },
+  {
+    "id": 11,
+    "name": "Aurora Ventures",
+    "location": "Pune, India",
+    "industry": "Energy",
+    "employees": 496,
+    "website": "https://auroraventures.example.com"
+  },
+  {
+    "id": 12,
+    "name": "Optima Analytics",
+    "location": "Chennai, India",
+    "industry": "Healthcare",
+    "employees": 945,
+    "website": "https://optimaanalytics.example.com"
+  },
+  {
+    "id": 13,
+    "name": "Pulse Tech",
+    "location": "San Francisco, USA",
+    "industry": "Fintech",
+    "employees": 1576,
+    "website": "https://pulsetech.example.com"
+  },
+  {
+    "id": 14,
+    "name": "BlueWave Ventures",
+    "location": "Delhi, India",
+    "industry": "AgriTech",
+    "employees": 813,
+    "website": "https://bluewaveventures.example.com"
+  },
+  {
+    "id": 15,
+    "name": "Helix Solutions",
+    "location": "Pune, India",
+    "industry": "AgriTech",
+    "employees": 547,
+    "website": "https://helixsolutions.example.com"
+  },
+  {
+    "id": 16,
+    "name": "Nexa Analytics",
+    "location": "Delhi, India",
+    "industry": "AI/ML",
+    "employees": 431,
+    "website": "https://nexaanalytics.example.com"
+  },
+  {
+    "id": 17,
+    "name": "Ion Studios",
+    "location": "Pune, India",
+    "industry": "E-commerce",
+    "employees": 947,
+    "website": "https://ionstudios.example.com"
+  },
+  {
+    "id": 18,
+    "name": "Summit Soft",
+    "location": "Hyderabad, India",
+    "industry": "Energy",
+    "employees": 131,
+    "website": "https://summitsoft.example.com"
+  },
+  {
+    "id": 19,
+    "name": "Apex Systems",
+    "location": "Pune, India",
+    "industry": "SaaS",
+    "employees": 239,
+    "website": "https://apexsystems.example.com"
+  },
+  {
+    "id": 20,
+    "name": "Nexa Systems",
+    "location": "Delhi, India",
+    "industry": "AgriTech",
+    "employees": 90,
+    "website": "https://nexasystems.example.com"
+  },
+  {
+    "id": 21,
+    "name": "Helix Tech",
+    "location": "Delhi, India",
+    "industry": "Energy",
+    "employees": 189,
+    "website": "https://helixtech.example.com"
+  },
+  {
+    "id": 22,
+    "name": "Ion Ventures",
+    "location": "Bengaluru, India",
+    "industry": "Energy",
+    "employees": 1637,
+    "website": "https://ionventures.example.com"
+  },
+  {
+    "id": 23,
+    "name": "Optima Analytics",
+    "location": "Hyderabad, India",
+    "industry": "Logistics",
+    "employees": 938,
+    "website": "https://optimaanalytics.example.com"
+  },
+  {
+    "id": 24,
+    "name": "Lumen Analytics",
+    "location": "Kolkata, India",
+    "industry": "Edtech",
+    "employees": 1768,
+    "website": "https://lumenanalytics.example.com"
+  },
+  {
+    "id": 25,
+    "name": "Lumen Ventures",
+    "location": "San Francisco, USA",
+    "industry": "E-commerce",
+    "employees": 1858,
+    "website": "https://lumenventures.example.com"
+  },
+  {
+    "id": 26,
+    "name": "Lumen Solutions",
+    "location": "Mumbai, India",
+    "industry": "Logistics",
+    "employees": 236,
+    "website": "https://lumensolutions.example.com"
+  },
+  {
+    "id": 27,
+    "name": "Aurora Soft",
+    "location": "Chennai, India",
+    "industry": "AgriTech",
+    "employees": 1361,
+    "website": "https://aurorasoft.example.com"
+  },
+  {
+    "id": 28,
+    "name": "Stratus Dynamics",
+    "location": "Pune, India",
+    "industry": "Edtech",
+    "employees": 1038,
+    "website": "https://stratusdynamics.example.com"
+  },
+  {
+    "id": 29,
+    "name": "BlueWave Tech",
+    "location": "New York, USA",
+    "industry": "Logistics",
+    "employees": 921,
+    "website": "https://bluewavetech.example.com"
+  },
+  {
+    "id": 30,
+    "name": "Ion Dynamics",
+    "location": "Pune, India",
+    "industry": "AI/ML",
+    "employees": 1716,
+    "website": "https://iondynamics.example.com"
+  },
+  {
+    "id": 31,
+    "name": "Lumen Dynamics",
+    "location": "Mumbai, India",
+    "industry": "Logistics",
+    "employees": 1984,
+    "website": "https://lumendynamics.example.com"
+  },
+  {
+    "id": 32,
+    "name": "Optima Dynamics",
+    "location": "London, UK",
+    "industry": "AI/ML",
+    "employees": 772,
+    "website": "https://optimadynamics.example.com"
+  },
+  {
+    "id": 33,
+    "name": "Nexa Soft",
+    "location": "Delhi, India",
+    "industry": "E-commerce",
+    "employees": 1779,
+    "website": "https://nexasoft.example.com"
+  },
+  {
+    "id": 34,
+    "name": "Optima Analytics",
+    "location": "Delhi, India",
+    "industry": "AI/ML",
+    "employees": 926,
+    "website": "https://optimaanalytics.example.com"
+  },
+  {
+    "id": 35,
+    "name": "Lumen Systems",
+    "location": "Mumbai, India",
+    "industry": "AgriTech",
+    "employees": 1544,
+    "website": "https://lumensystems.example.com"
+  },
+  {
+    "id": 36,
+    "name": "Quantum Analytics",
+    "location": "Mumbai, India",
+    "industry": "Logistics",
+    "employees": 1868,
+    "website": "https://quantumanalytics.example.com"
+  },
+  {
+    "id": 37,
+    "name": "Helix Soft",
+    "location": "New York, USA",
+    "industry": "Healthcare",
+    "employees": 963,
+    "website": "https://helixsoft.example.com"
+  },
+  {
+    "id": 38,
+    "name": "Summit Works",
+    "location": "Chennai, India",
+    "industry": "AI/ML",
+    "employees": 1694,
+    "website": "https://summitworks.example.com"
+  },
+  {
+    "id": 39,
+    "name": "Nexa Works",
+    "location": "London, UK",
+    "industry": "Fintech",
+    "employees": 606,
+    "website": "https://nexaworks.example.com"
+  },
+  {
+    "id": 40,
+    "name": "Pulse Analytics",
+    "location": "Bengaluru, India",
+    "industry": "Energy",
+    "employees": 631,
+    "website": "https://pulseanalytics.example.com"
+  }
+]
